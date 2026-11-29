@@ -958,13 +958,13 @@
  },
  {
   "week": "2026-11-23",
-  "ids": 989,
-  "replay": 923,
-  "record": 989,
-  "rebuilt": 38,
-  "bytes": 349267951,
+  "ids": 1123,
+  "replay": 1052,
+  "record": 1122,
+  "rebuilt": 65,
+  "bytes": 400134525,
   "missing_ids": 0,
-  "est": 989,
+  "est": 1123,
   "partial": true
  }
 ]
