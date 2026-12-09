@@ -980,13 +980,13 @@
  },
  {
   "week": "2026-12-07",
-  "ids": 384,
-  "replay": 381,
-  "record": 384,
-  "rebuilt": 9,
-  "bytes": 144025007,
+  "ids": 648,
+  "replay": 643,
+  "record": 648,
+  "rebuilt": 13,
+  "bytes": 239208714,
   "missing_ids": 0,
-  "est": 384,
+  "est": 648,
   "partial": true
  }
 ]
