@@ -991,13 +991,13 @@
  },
  {
   "week": "2026-12-14",
-  "ids": 127,
-  "replay": 127,
-  "record": 127,
-  "rebuilt": 0,
-  "bytes": 47172256,
+  "ids": 425,
+  "replay": 421,
+  "record": 425,
+  "rebuilt": 37,
+  "bytes": 158210460,
   "missing_ids": 0,
-  "est": 127,
+  "est": 425,
   "partial": true
  }
 ]
