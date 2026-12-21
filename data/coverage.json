@@ -991,13 +991,24 @@
  },
  {
   "week": "2026-12-14",
-  "ids": 1316,
-  "replay": 1296,
-  "record": 1314,
-  "rebuilt": 69,
-  "bytes": 478915555,
+  "ids": 1371,
+  "replay": 1351,
+  "record": 1369,
+  "rebuilt": 72,
+  "bytes": 498025892,
   "missing_ids": 0,
-  "est": 1316,
+  "est": 1371,
+  "partial": false
+ },
+ {
+  "week": "2026-12-21",
+  "ids": 114,
+  "replay": 108,
+  "record": 114,
+  "rebuilt": 1,
+  "bytes": 38994004,
+  "missing_ids": 0,
+  "est": 114,
   "partial": true
  }
 ]
