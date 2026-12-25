@@ -1003,10 +1003,10 @@
  {
   "week": "2026-12-21",
   "ids": 756,
-  "replay": 656,
+  "replay": 706,
   "record": 752,
   "rebuilt": 12,
-  "bytes": 248092919,
+  "bytes": 266724001,
   "missing_ids": 0,
   "est": 756,
   "partial": true
