@@ -1014,10 +1014,10 @@
  {
   "week": "2026-12-28",
   "ids": 266,
-  "replay": 135,
+  "replay": 185,
   "record": 260,
   "rebuilt": 5,
-  "bytes": 50622067,
+  "bytes": 69358306,
   "missing_ids": 0,
   "est": 266,
   "partial": true
