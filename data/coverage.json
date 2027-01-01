@@ -1013,13 +1013,13 @@
  },
  {
   "week": "2026-12-28",
-  "ids": 266,
-  "replay": 185,
-  "record": 260,
-  "rebuilt": 5,
-  "bytes": 69358306,
-  "missing_ids": 0,
-  "est": 266,
+  "ids": 701,
+  "replay": 232,
+  "record": 686,
+  "rebuilt": 7,
+  "bytes": 87555613,
+  "missing_ids": 168,
+  "est": 869,
   "partial": true
  }
 ]
